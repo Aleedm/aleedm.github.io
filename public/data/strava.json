@@ -23,12 +23,12 @@
     }
   },
   "latest": {
-    "name": "Corsa mattutina",
-    "date": "2026-11-29T09:23:49Z",
-    "distance": 5600,
-    "movingTime": 2404,
-    "elevation": 0,
-    "url": "https://www.strava.com/activities/21162460510"
+    "name": "Corsa dell'ora di pranzo",
+    "date": "2026-12-01T12:21:36Z",
+    "distance": 6433.8,
+    "movingTime": 2067,
+    "elevation": 12,
+    "url": "https://www.strava.com/activities/21187959383"
   },
   "activities": {
     "hiking": {
