@@ -23,12 +23,12 @@
     }
   },
   "latest": {
-    "name": "Corsa mattutina",
-    "date": "2026-12-12T10:47:50Z",
-    "distance": 14663.3,
-    "movingTime": 5032,
-    "elevation": 114,
-    "url": "https://www.strava.com/activities/21318013991"
+    "name": "Corsa pomeridiana",
+    "date": "2026-12-13T14:17:36Z",
+    "distance": 5695.9,
+    "movingTime": 2402,
+    "elevation": 0,
+    "url": "https://www.strava.com/activities/21332189534"
   },
   "activities": {
     "hiking": {
